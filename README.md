@@ -2,6 +2,10 @@
 
 Static, responsive website for PT Cahaya Multazam Penuh Cinta. The site uses plain HTML, CSS, JavaScript, and an SVG logo; it has no build step or runtime dependencies.
 
+## Live demo
+
+https://cahaya-multazam.vercel.app/
+
 ## Vercel deployment
 
 The project is deployed from the repository root. Use the `Other` framework preset and leave the build command empty. Vercel serves `index.html` and the adjacent static assets directly.
